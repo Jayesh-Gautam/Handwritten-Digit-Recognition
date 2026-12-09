@@ -1,0 +1,17 @@
+Cross-validating dummy on training data only...
+Cross-validating knn on training data only...
+Cross-validating logistic_regression on training data only...
+Selected knn by CV. Fitting on training rows and evaluating held-out rows once...
+{
+  "selected_model": "knn",
+  "selection_metric": "mean CV macro F1",
+  "accuracy": 0.9833333333333333,
+  "precision_macro": 0.9834490837586813,
+  "recall_macro": 0.983095238095238,
+  "f1_macro": 0.9830456008969376,
+  "test_samples": 360,
+  "errors": 6,
+  "final_fit_seconds": 0.002367099979892373,
+  "test_predict_and_proba_seconds": 0.014074100065045059
+}
+Artifacts saved to D:\Project\assingment_test\.verification-gm9ajodv

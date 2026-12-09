@@ -1,0 +1,23 @@
+{
+  "python": "3.12.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "seed": 42,
+  "versions": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.3",
+    "joblib": "1.5.1",
+    "fastapi": "0.115.12"
+  },
+  "model_parameters": {
+    "dummy": "Pipeline(steps=[('classifier', DummyClassifier(strategy='most_frequent'))])",
+    "knn": "Pipeline(steps=[('scaler', MinMaxScaler()),\n                ('classifier', KNeighborsClassifier(weights='distance'))])",
+    "logistic_regression": "Pipeline(steps=[('scaler', StandardScaler()),\n                ('classifier',\n                 LogisticRegression(max_iter=3000, random_state=42))])"
+  },
+  "dataset_sha256": "f6d9e39f37dc45d327f6db33428ee58970ccceabb2535a5c179de35886b70443",
+  "model_sha256": "35f21b4f50d37b2af6c3ac5ee7898df82897699e9083c2d018bd791fcbc2b60c",
+  "serialized_predictions_verified": true,
+  "thread_limit": 1,
+  "dataset_source": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html"
+}

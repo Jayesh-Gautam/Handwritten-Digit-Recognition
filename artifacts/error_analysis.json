@@ -1,0 +1,74 @@
+{
+  "confusion_pairs": [
+    {
+      "actual": 8,
+      "predicted": 1,
+      "count": 2
+    },
+    {
+      "actual": 6,
+      "predicted": 8,
+      "count": 1
+    },
+    {
+      "actual": 8,
+      "predicted": 7,
+      "count": 1
+    },
+    {
+      "actual": 9,
+      "predicted": 4,
+      "count": 1
+    },
+    {
+      "actual": 9,
+      "predicted": 8,
+      "count": 1
+    }
+  ],
+  "misclassified": [
+    {
+      "test_position": 36,
+      "dataset_row": 492,
+      "actual": 6,
+      "predicted": 8,
+      "probability_of_prediction": 0.5718681207889489
+    },
+    {
+      "test_position": 51,
+      "dataset_row": 1553,
+      "actual": 8,
+      "predicted": 1,
+      "probability_of_prediction": 1.0
+    },
+    {
+      "test_position": 76,
+      "dataset_row": 1666,
+      "actual": 8,
+      "predicted": 7,
+      "probability_of_prediction": 0.5733705932187032
+    },
+    {
+      "test_position": 93,
+      "dataset_row": 69,
+      "actual": 9,
+      "predicted": 4,
+      "probability_of_prediction": 0.6142519061627925
+    },
+    {
+      "test_position": 101,
+      "dataset_row": 1100,
+      "actual": 9,
+      "predicted": 8,
+      "probability_of_prediction": 0.6267937138648997
+    },
+    {
+      "test_position": 127,
+      "dataset_row": 129,
+      "actual": 8,
+      "predicted": 1,
+      "probability_of_prediction": 0.7990896829876902
+    }
+  ],
+  "note": "Post-evaluation hypotheses only; errors were not used to change model settings."
+}

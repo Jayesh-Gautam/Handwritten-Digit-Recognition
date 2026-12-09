@@ -1,0 +1,52 @@
+{
+  "dataset": "sklearn.datasets.load_digits",
+  "samples": 1797,
+  "image_shape": [
+    8,
+    8
+  ],
+  "features": 64,
+  "classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "valid_pixel_range": [
+    0,
+    16
+  ],
+  "train_samples": 1437,
+  "test_samples": 360,
+  "training_pixel_min": 0.0,
+  "training_pixel_max": 16.0,
+  "training_zero_pixel_fraction": 0.48855036534446766,
+  "missing_training_values": 0,
+  "training_pixel_counts_0_to_16": [
+    44931,
+    3284,
+    2630,
+    2344,
+    2583,
+    2244,
+    2049,
+    2136,
+    2774,
+    2087,
+    2173,
+    2252,
+    2929,
+    2798,
+    2881,
+    3483,
+    8390
+  ],
+  "flattening": "row-major: feature index = 8 * row + column; images.reshape(n, 64) equals data",
+  "exploration_scope": "Training images and pixel intensities; full labels only for required class counts and stratification."
+}

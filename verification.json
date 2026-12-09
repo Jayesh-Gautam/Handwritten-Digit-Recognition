@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "verified_at_utc": "2026-12-09T07:48:49.888779+00:00",
+  "dependency_check": "No broken requirements found.",
+  "pytest_summary": "........................                                                 [100%]\n============================== warnings summary ===============================\n.venv\\Lib\\site-packages\\starlette\\testclient.py:37\n  D:\\Project\\assingment_test\\.venv\\Lib\\site-packages\\starlette\\testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.\n    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n24 passed, 1 warning in 12.85s",
+  "reproducibility": {
+    "passed": true,
+    "exact_matching_metrics": [
+      "selected_model",
+      "selection_metric",
+      "accuracy",
+      "precision_macro",
+      "recall_macro",
+      "f1_macro",
+      "test_samples",
+      "errors"
+    ],
+    "exact_matching_files": [
+      "split_indices.json",
+      "test_predictions.csv",
+      "confusion_matrix.csv",
+      "classification_report.json",
+      "dataset_summary.json",
+      "error_analysis.json"
+    ],
+    "all_cv_scores_match": true,
+    "note": "Repeated the identical fixed experiment; runtime timings are intentionally excluded."
+  },
+  "http_smoke": {
+    "health_status": 200,
+    "prediction_status": 200,
+    "invalid_input_status": 422,
+    "prediction": {
+      "predicted_digit": 0,
+      "probabilities": {
+        "0": 1.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "selected_model": "knn",
+  "selection_metric": "mean CV macro F1",
+  "accuracy": 0.9833333333333333,
+  "precision_macro": 0.9834490837586813,
+  "recall_macro": 0.983095238095238,
+  "f1_macro": 0.9830456008969376,
+  "test_samples": 360,
+  "errors": 6,
+  "final_fit_seconds": 0.002848200034350157,
+  "test_predict_and_proba_seconds": 0.014265700010582805
+}
