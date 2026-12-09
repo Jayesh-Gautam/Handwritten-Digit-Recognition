@@ -6,7 +6,7 @@ from pathlib import Path
 import zipfile
 
 ROOT = Path(__file__).resolve().parent
-FILES = ["README.md", "PLAN.md", "requirements.txt", "requirements-lock.txt", "pytest.ini",
+FILES = ["README.md", "requirements.txt", "requirements-lock.txt", "pytest.ini",
          "train.py", "digits_model.py", "predict.py", "api.py", "create_report_figures.py", "verify_submission.py",
          "package_submission.py", "verification.json"]
 REQUIRED = ["artifacts/model.joblib", "artifacts/metrics.json", "artifacts/results.md",

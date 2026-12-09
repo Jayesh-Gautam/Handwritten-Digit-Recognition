@@ -41,7 +41,7 @@ The submission already includes `artifacts/model.joblib`, so prediction also wor
 5. Selects the highest mean CV macro F1; mean accuracy and then alphabetical model name break ties. Fixed model settings are declared before evaluation. KNN uses MinMaxScaler, five neighbors and distance weighting; Logistic Regression uses StandardScaler, C=1 and max_iter=3000. Dummy predicts the most frequent training class. No test-based tuning is performed.
 6. Refits the winning pipeline on training rows only, evaluates on held-out rows, saves the complete pipeline, and checks that deserialization preserves predictions and probabilities exactly. Reports accuracy, macro precision/recall/F1, per-class metrics, a labeled 10 × 10 confusion matrix and all misclassified test images.
 
-Read **[artifacts/results.md](artifacts/results.md)** for the measured CV comparison, runtime and interpretability discussion, final metrics, error patterns and image galleries. This report is regenerated from actual results on every training run. **[PLAN.md](PLAN.md)** records the implementation plan.
+Read **[artifacts/results.md](artifacts/results.md)** for the measured CV comparison, runtime and interpretability discussion, final metrics, error patterns and image galleries. This report is regenerated from actual results on every training run.
 
 ## Task 1 results — Data exploration
 
