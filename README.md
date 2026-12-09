@@ -1,4 +1,4 @@
-# Handwritten digit recognition — Set C
+# Handwritten digit recognition
 
 Complete, reproducible implementation of all six tasks in the supplied candidate assignment, plus the optional FastAPI endpoint. Run locally on CPU; no credentials or downloaded dataset are needed. The dataset is bundled with scikit-learn.
 
@@ -331,7 +331,6 @@ Explain the distinction between **CV for selection**, **refitting on the trainin
 
 ## Sources
 
-- Assignment: `Set_C_Handwritten_Digits_Candidate_Assignment.pdf`, supplied by the user.
 - Official dataset documentation: https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html
 - Leakage and pipeline guidance: https://scikit-learn.org/stable/common_pitfalls.html
 - Model documentation: https://scikit-learn.org/stable/modules/neighbors.html and https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
